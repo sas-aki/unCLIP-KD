@@ -1,0 +1,11 @@
+torch>=1.13.0
+torchvision>=0.14.0
+numpy
+Pillow
+tqdm
+opencv-python
+diffusers>=0.20.0
+transformers>=4.25.0
+accelerate>=0.20.0
+scipy
+scikit-learn
